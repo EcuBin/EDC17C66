@@ -1,0 +1,29 @@
+# ZenZeFi Mercedes Proxy Requirements
+# Core dependencies for ECU communication proxy
+
+# Standard library modules used (no installation needed):
+# - socket
+# - threading  
+# - logging
+# - time
+# - struct
+# - typing
+# - json
+# - argparse
+# - sys
+
+# Optional dependencies for enhanced functionality:
+# pyserial>=3.5          # For serial communication if needed
+# cantools>=37.0.0       # For CAN bus protocol handling
+# python-can>=4.0.0      # For CAN interface support
+# pycryptodome>=3.15.0   # For encryption/security features
+
+# Development and testing dependencies:
+# pytest>=7.0.0          # For unit testing
+# pytest-cov>=4.0.0      # For test coverage
+# black>=22.0.0          # For code formatting
+# flake8>=5.0.0          # For code linting
+
+# Documentation dependencies:
+# sphinx>=5.0.0          # For generating documentation
+# sphinx-rtd-theme>=1.0.0 # For documentation theme
