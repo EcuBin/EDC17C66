@@ -1,0 +1,39 @@
+{
+    "proxy": {
+        "listen_port": 8080,
+        "target_host": "192.168.1.1",
+        "target_port": 502,
+        "log_level": "INFO",
+        "max_clients": 10,
+        "timeout": 30
+    },
+    "mercedes_ecu": {
+        "ecu_id": "10SW034933P695FKS1",
+        "hw_pn": "6519012802",
+        "boot_pn": "6519041400",
+        "prog_pn": "6519022703",
+        "calibration_pn": "6519035053",
+        "model": "CR41NFZ-651-FKS1-447A_LL-140kW-3OSL2S_D-EU6I_OPS-ME17",
+        "device": "45/1/EDC17C66/1/P695//P_695_FKS1__CV180500///",
+        "protocol_version": "UDS",
+        "can_id_request": "0x7D0",
+        "can_id_response": "0x7D8"
+    },
+    "security": {
+        "allowed_services": [
+            "0x10",
+            "0x22",
+            "0x23",
+            "0x2E",
+            "0x31"
+        ],
+        "require_authentication": false,
+        "seed_key_algorithm": "mercedes_standard"
+    },
+    "logging": {
+        "log_file": "zenzefi_mercedes_proxy.log",
+        "log_rotation": true,
+        "max_log_size_mb": 100,
+        "backup_count": 5
+    }
+}
